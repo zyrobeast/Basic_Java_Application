@@ -1,0 +1,1 @@
+The most basic java application template i built in class 10.
